@@ -4,6 +4,6 @@ import { categoryController, productsController } from "../controllers/category.
 const route = express.Router();
 
 route.get('/categories', categoryController);
-route.get('/products', productsController);
+route.get('/products/:id', productsController);
 
 export default route
